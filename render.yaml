@@ -28,4 +28,4 @@ services:
         fromService:
           type: web
           name: breatheasy-backend
-          property: host
+          envVarKey: RENDER_EXTERNAL_URL
